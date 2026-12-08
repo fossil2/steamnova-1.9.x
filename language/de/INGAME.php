@@ -1446,4 +1446,26 @@ $LNG['kb_repaired_defense']       = 'Reparierte Verteidigung';
 $LNG['kb_moon_chance']            = 'Mondchance';
 $LNG['kb_moon_created']           = 'Die großen Mengen an Trümmern formten einen Mond!';
 
+//MODULE_ALIEN_MOON
+$LNG['alien_moon_title']          = "Alien-Mondschuss";
+$LNG['alien_moon_selection']      = "Auswahl";
+$LNG['alien_moon_chance']         = "Erfolgschance";
+$LNG['alien_moon_cost']           = "Kosten";
+$LNG['alien_moon_planet_required'] = "Wechsle auf einen regulären Planeten, um einen Mond anzufordern.";
+$LNG['alien_moon_already_has_moon'] = "Dieser Planet hat bereits einen Mond.";
+$LNG['alien_moon_request']        = "Mondschuss anfordern";
+$LNG['alien_moon_intro']          = "Wähle ein Paket für einen Mondschuss über deinem aktuellen Planeten %s.";
+$LNG['alien_moon_cooldown_remaining'] = "Der nächste Mondschuss ist in %s möglich.";
+$LNG['alien_moon_package_small']  = "Kleiner Mond";
+$LNG['alien_moon_package_medium'] = "Mittlerer Mond";
+$LNG['alien_moon_package_large']  = "Großer Mond";
+$LNG['alien_moon_success']        = "Die Aliens haben das Feuer eröffnet. Ein neuer Mond kreist um deinen Planeten!";
+$LNG['alien_moon_success_debris'] = "Die Aliens haben das Feuer eröffnet. Ein neuer Mond kreist um deinen Planeten und ein Trümmerfeld ist entstanden!";
+$LNG['alien_moon_failed']         = "Die Aliens haben das Feuer eröffnet. Dabei ist kein Mond entstanden.";
+$LNG['alien_moon_invalid_package'] = "Wähle ein gültiges Paket.";
+$LNG['alien_moon_cooldown_active'] = "Die Alien-Flotte lädt ihre Waffen noch auf. Bitte warte, bis die Abklingzeit abgelaufen ist.";
+$LNG['alien_moon_insufficient_darkmatter'] = "Du hast nicht genügend Dunkle Materie für dieses Paket.";
+$LNG['lm_alien_moon']              = "Alien-Mondschuss";
+$LNG['alien_moon_warning']         = "Vorsicht! Auf die Aliens ist nicht immer Verlass. Die Dunkle Materie wird auch dann abgezogen, wenn kein Mond entsteht.";
+
 // Translated into German by Jan . All rights reversed (C) 2011

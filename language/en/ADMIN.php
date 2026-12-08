@@ -1381,3 +1381,22 @@ $LNG['du_select_all_tables'] = 'All Tables';
 $LNG['du_choose_tables'] = 'Select tables';
 $LNG['du_success'] = 'Backup created successfully! File: %s';
 $LNG['du_not_tables_selected'] = 'You have no tables selected to backup!';
+
+//MODULE_ALIEN_MOON_ADMIN
+$LNG['alien_moon_admin_title'] = "Alien Moonshot Settings";
+$LNG['alien_moon_admin_chance_mode'] = "Success chance mode";
+$LNG['alien_moon_admin_chance_global_mode'] = "Same success chance for all packages";
+$LNG['alien_moon_admin_chance_package_mode'] = "Separate success chance for each package";
+$LNG['alien_moon_admin_chance_global'] = "Global success chance";
+$LNG['alien_moon_admin_package_small'] = "Package 1 (Small Moon)";
+$LNG['alien_moon_admin_package_medium'] = "Package 2 (Medium Moon)";
+$LNG['alien_moon_admin_package_large'] = "Package 3 (Large Moon)";
+$LNG['alien_moon_admin_package_fields'] = "Cost / Diameter / Success chance";
+$LNG['alien_moon_admin_cooldown_hours'] = "Cooldown (hours)";
+$LNG['alien_moon_admin_cooldown_mode'] = "Cooldown scope";
+$LNG['alien_moon_admin_cooldown_account'] = "Per player account";
+$LNG['alien_moon_admin_cooldown_planet'] = "Per planet";
+$LNG['alien_moon_admin_debris_enabled'] = "Create a debris field?";
+$LNG['alien_moon_admin_debris_metal'] = "Debris field: Metal";
+$LNG['alien_moon_admin_debris_crystal'] = "Debris field: Crystal";
+

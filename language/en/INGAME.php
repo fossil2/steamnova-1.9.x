@@ -1474,3 +1474,26 @@ $LNG['kb_repaired_defense']                 = 'Repaired defense';
 $LNG['kb_moon_chance']                      = 'Chance of moon creation';
 $LNG['kb_moon_created']                     = 'The large amount of debris formed a moon!';
 
+//MODULE_ALIEN_MOON
+$LNG['alien_moon_title'] = "Alien Moonshot";
+$LNG['alien_moon_selection'] = "Selection";
+$LNG['alien_moon_chance'] = "Success chance";
+$LNG['alien_moon_cost'] = "Cost";
+$LNG['alien_moon_planet_required'] = "Switch to a regular planet to request a moonshot.";
+$LNG['alien_moon_already_has_moon'] = "This planet already has a moon.";
+$LNG['alien_moon_request'] = "Request moonshot";
+$LNG['alien_moon_intro'] = "Choose a moonshot package for your current planet %s.";
+$LNG['alien_moon_cooldown_remaining'] = "You can request another moonshot in %s.";
+$LNG['alien_moon_package_small'] = "Small Moon";
+$LNG['alien_moon_package_medium'] = "Medium Moon";
+$LNG['alien_moon_package_large'] = "Large Moon";
+$LNG['alien_moon_success'] = "The aliens opened fire. A new moon now orbits your planet!";
+$LNG['alien_moon_success_debris'] = "The aliens opened fire. A new moon now orbits your planet, and a debris field has formed!";
+$LNG['alien_moon_failed'] = "The aliens opened fire, but no moon formed.";
+$LNG['alien_moon_invalid_package'] = "Select a valid package.";
+$LNG['alien_moon_cooldown_active'] = "The alien fleet is still recharging its weapons. Please wait until the cooldown ends.";
+$LNG['alien_moon_insufficient_darkmatter'] = "You do not have enough Dark Matter for this package.";
+$LNG['lm_alien_moon'] = "Alien Moonshot";
+$LNG['alien_moon_warning'] = "Beware! The aliens are not always reliable. You will be charged Dark Matter even if no moon forms.";
+
+

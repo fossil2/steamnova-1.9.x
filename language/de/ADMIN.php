@@ -43,6 +43,24 @@ $LNG['ad_infos_no'] = "Nein";
 $LNG['ad_infos_active'] = "Aktiv";
 $LNG['ad_infos_inactive'] = "Inaktiv";
 
+//MODULE_ALIEN_MOON_ADMIN
+$LNG['alien_moon_admin_title'] = "Alien-Mondschuss – Einstellungen";
+$LNG['alien_moon_admin_chance_mode'] = "Berechnung der Erfolgschance";
+$LNG['alien_moon_admin_chance_global_mode'] = "Gleiche Erfolgschance für alle Pakete";
+$LNG['alien_moon_admin_chance_package_mode'] = "Eigene Erfolgschance pro Paket";
+$LNG['alien_moon_admin_chance_global'] = "Allgemeine Erfolgschance";
+$LNG['alien_moon_admin_package_small'] = "Paket 1 (Kleiner Mond)";
+$LNG['alien_moon_admin_package_medium'] = "Paket 2 (Mittlerer Mond)";
+$LNG['alien_moon_admin_package_large'] = "Paket 3 (Großer Mond)";
+$LNG['alien_moon_admin_package_fields'] = "Kosten / Durchmesser / Erfolgschance";
+$LNG['alien_moon_admin_cooldown_hours'] = "Abklingzeit (in Stunden)";
+$LNG['alien_moon_admin_cooldown_mode'] = "Geltungsbereich der Abklingzeit";
+$LNG['alien_moon_admin_cooldown_account'] = "Pro Spielerkonto";
+$LNG['alien_moon_admin_cooldown_planet'] = "Pro Planet";
+$LNG['alien_moon_admin_debris_enabled'] = "Trümmerfeld erzeugen?";
+$LNG['alien_moon_admin_debris_metal'] = "Trümmerfeld: Metall";
+$LNG['alien_moon_admin_debris_crystal'] = "Trümmerfeld: Kristall";
+
 //---------------	GENERAL	------------------------//
 $LNG['adm_login'] = 'Login';
 $LNG['adm_username'] = 'Username';
