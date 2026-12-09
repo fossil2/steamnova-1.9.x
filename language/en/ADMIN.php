@@ -127,6 +127,13 @@ $LNG['rank_1'] = 'Moderator';
 $LNG['rank_2'] = 'Operator';
 $LNG['rank_3'] = 'Admin';
 
+// 	Admin menu
+$LNG['se_show_unlearned_technology'] = 'Show technologies not yet researched';
+$LNG['se_show_tech_no_research'] = 'Show technologies even without a research lab';
+$LNG['se_show_ships_no_shipyard'] = 'Show ships even without a shipyard';
+$LNG['se_show_unlearned_ships'] = 'Show ships not yet unlocked';
+$LNG['se_show_unlearned_buildings'] = 'Show buildings not yet unlocked';
+
 
 // 	Tempo
 $LNG['time_days'] = 'Days';

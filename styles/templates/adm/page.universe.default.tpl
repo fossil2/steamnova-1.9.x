@@ -63,24 +63,24 @@ $(document).ready(function(){
 	<input id="energySpeed" class="form-control py-1 bg-dark text-white my-1 border border-secondary" name="energySpeed" value="{$energySpeed}" type="text">
 </div>
 <div class="form-gorup d-flex my-1 p-2 ">
-	<label class="text-start my-1 cursor-pointer hover-underline" for="show_unlearned_ships">Show unlearned ships</label>
-	<input class="mx-2" id="show_unlearned_ships" name="show_unlearned_ships" {if $show_unlearned_ships} checked="checked"{/if} type="checkbox">
+    <label class="text-start my-1 cursor-pointer hover-underline" for="show_unlearned_ships">{$LNG.se_show_unlearned_ships}</label>
+    <input class="mx-2" id="show_unlearned_ships" name="show_unlearned_ships" {if $show_unlearned_ships} checked="checked"{/if} type="checkbox">
 </div>
 <div class="form-gorup d-flex my-1 p-2 ">
-	<label class="text-start my-1 cursor-pointer hover-underline" for="show_unlearned_buildings">Show unlearned buildings</label>
-	<input class="mx-2" id="show_unlearned_buildings" name="show_unlearned_buildings" {if $show_unlearned_buildings} checked="checked"{/if} type="checkbox">
+    <label class="text-start my-1 cursor-pointer hover-underline" for="show_unlearned_buildings">{$LNG.se_show_unlearned_buildings}</label>
+    <input class="mx-2" id="show_unlearned_buildings" name="show_unlearned_buildings" {if $show_unlearned_buildings} checked="checked"{/if} type="checkbox">
 </div>
 <div class="form-gorup d-flex my-1 p-2 ">
-	<label class="text-start my-1 cursor-pointer hover-underline" for="show_unlearned_technology">Show unlearned technology</label>
-	<input class="mx-2" id="show_unlearned_technology" name="show_unlearned_technology" {if $show_unlearned_technology} checked="checked"{/if} type="checkbox">
+    <label class="text-start my-1 cursor-pointer hover-underline" for="show_unlearned_technology">{$LNG.se_show_unlearned_technology}</label>
+    <input class="mx-2" id="show_unlearned_technology" name="show_unlearned_technology" {if $show_unlearned_technology} checked="checked"{/if} type="checkbox">
 </div>
 <div class="form-gorup d-flex my-1 p-2 ">
-	<label class="text-start my-1 cursor-pointer hover-underline" for="show_tech_no_research">Show technology if no research center</label>
-	<input class="mx-2" id="show_tech_no_research" name="show_tech_no_research" {if $show_tech_no_research} checked="checked"{/if} type="checkbox">
+    <label class="text-start my-1 cursor-pointer hover-underline" for="show_tech_no_research">{$LNG.se_show_tech_no_research}</label>
+    <input class="mx-2" id="show_tech_no_research" name="show_tech_no_research" {if $show_tech_no_research} checked="checked"{/if} type="checkbox">
 </div>
 <div class="form-gorup d-flex my-1 p-2 ">
-	<label class="text-start my-1 cursor-pointer hover-underline" for="show_ships_no_shipyard">Show ships if no shipyard</label>
-	<input class="mx-2" id="show_ships_no_shipyard" name="show_ships_no_shipyard" {if $show_ships_no_shipyard} checked="checked"{/if} type="checkbox">
+    <label class="text-start my-1 cursor-pointer hover-underline" for="show_ships_no_shipyard">{$LNG.se_show_ships_no_shipyard}</label>
+    <input class="mx-2" id="show_ships_no_shipyard" name="show_ships_no_shipyard" {if $show_ships_no_shipyard} checked="checked"{/if} type="checkbox">
 </div>
 <div class="form-gorup d-flex flex-column my-1 p-2 ">
 	<label class="text-start my-1 cursor-pointer hover-underline" for="forum_url">{$LNG.se_forum_link}</label>

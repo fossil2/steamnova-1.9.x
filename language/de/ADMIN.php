@@ -17,6 +17,11 @@
 
 //Test admin 
 $LNG['username'] = "username";
+$LNG['se_show_unlearned_ships'] = 'Noch nicht freigeschaltete Schiffe anzeigen';
+$LNG['se_show_unlearned_buildings'] = 'Noch nicht freigeschaltete Gebäude anzeigen';
+$LNG['se_show_unlearned_technology'] = 'Noch nicht erforschte Technologien anzeigen';
+$LNG['se_show_tech_no_research'] = 'Technologien auch ohne Forschungslabor anzeigen';
+$LNG['se_show_ships_no_shipyard'] = 'Schiffe auch ohne Raumschiffwerft anzeigen';
 
  //-------------- ShowInfosPage.class.php - page.information.default.tpl -------------------- ----//
 $LNG['ad_infos_server'] = "Server";
