@@ -443,7 +443,22 @@ function allowedTo($side)
 {
 	global $USER;
 
-	return ($USER['authlevel'] == AUTH_ADM || (isset($USER['rights']) && $USER['rights'][$side] == 1));
+	// During admin login, $USER may be false or not initialized yet.
+	// Never grant permissions without a valid user array.
+	if (!is_array($USER)) {
+		return false;
+	}
+
+	// Full administrator privileges.
+	if (isset($USER['authlevel']) && (int)$USER['authlevel'] === AUTH_ADM) {
+		return true;
+	}
+
+	// Rights may be missing or false before login.
+	return isset($USER['rights'])
+		&& is_array($USER['rights'])
+		&& isset($USER['rights'][$side])
+		&& (int)$USER['rights'][$side] === 1;
 }
 
 function isactiveDMExtra($Extra, $Time)
